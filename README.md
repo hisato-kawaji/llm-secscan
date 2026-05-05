@@ -29,7 +29,8 @@ source tree
 ## Install (dev)
 
 ```bash
-pip install -e .
+pip install -e ".[dev]"
+pytest
 ```
 
 ## Usage
